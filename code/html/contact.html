@@ -1,0 +1,75 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Formulaire de contact</title>
+    <meta name="description" content="Page avec formulaire de contact">
+    <link rel="stylesheet" href="css/style.css">
+</head>
+<body>
+    <!-- En-tête de la page -->
+    <header>
+        <!-- Logo du site -->
+        <a href="index.html">
+            <img src="images/logo.png" alt="Logo Les ongles de Flo" width="50">
+        </a>
+
+        <!-- Menu de navigation -->
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="mes-prestations.html">Mes prestations</a></li>
+                <li><a href="contact.html">Contact</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Contenu de la page -->
+    <main>
+        <!-- Titre de la page -->
+        <h1>Formulaire de contact</h1>
+        <h2>T'as une question ? N'hésite pas à me la poser !</h2>
+
+        <!-- Formulaire -->
+        <form action="#" method="post">
+            <div>
+                <label for="nom">Nom</label>
+                <input type="text" id="nom" name="nom" required>
+            </div>
+
+            <div>
+                <label for="prenom">Prénom</label>
+                <input type="text" id="prenom" name="prenom" required>
+            </div>
+
+            <div>
+                <label for="email">Adresse mail</label>
+                <input type="email" id="email" name="email" required>
+            </div>
+
+            <div>
+                <label for="message">Message</label>
+                <textarea id="message" name="message" rows="6" required></textarea>
+            </div>
+
+            <button type="submit">Envoyer</button>
+        </form>
+    </main>
+
+    <!-- Pied de page -->
+    <footer>
+        <nav>
+            <ul>
+                <li><a href="index.html">Accueil</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="auteur.html">Auteur</a></li>
+            </ul>
+        </nav>
+        <hr>
+        <p>
+            <small>&copy; Copyright 2026 - Les ongles de Flo</small>
+        </p>
+    </footer>
+</body>
+</html>
