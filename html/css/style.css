@@ -1,0 +1,314 @@
+/* VARIABLES */
+:root {
+    --background-color: #ffd9e9;
+    --header-footer: #310b1af1;
+    --hover-color: #fddcf0;
+    --form-color: #69345370;
+    --send-form-color: #cc8cac86;
+    --font-color: #220707;
+    --menu-color: #ffcee9;
+}
+
+/* Général */
+* {
+    box-sizing: border-box;
+    margin: 0;
+    padding: 0;
+}
+
+/* Police générale */
+body {
+    font-family: Georgia, serif;
+    background-color: var(--background-color);
+    color: var(--font-color);
+    line-height: 1.6;
+}
+
+/* Images générales */
+img {
+    max-width: 100%;
+    height: auto;
+    display: block;
+}
+
+/* MENU DE NAVIGATION */
+header {
+    background-color: var(--header-footer);
+    padding: 10px 30px;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Logo */
+header img {
+    width: 60px;
+}
+
+/* Bouton menu */
+header nav button {
+    display: none;
+    background: none;
+    border: none;
+    font-size: 1rem;
+    color: var(--menu-color);
+    cursor: pointer;
+}
+
+/* Menu - Liste */
+header nav ul {
+    display: flex;
+    list-style: none;
+    gap: 15px;
+}
+
+/* Menu - Blocs liste */
+header nav a {
+    display: inline-block;
+    background-color: var(--menu-color);
+    color: var(--font-color);
+    text-decoration: none;
+    padding: 10px 20px;
+    border-radius: 30px;
+    font-size: 1rem;
+    text-align: center;
+}
+
+/* Menu - Survol */
+header nav a:hover {
+    background-color: var(--hover-color);
+}
+
+/* EN-TÊTE DE PAGE */
+main {
+    padding-bottom: 90px;
+}
+
+/* En-tête - Général */
+.couverture {
+    position: relative;
+    text-align: center;
+    margin-bottom: 60px;
+}
+
+/* En-tête - Image */
+.couverture img {
+    width: 100%;
+    height: 500px;
+    object-fit: cover;
+}
+
+/* En-tête - Titre */
+.couverture h1 {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    width: 100%;
+    font-size: 6.5rem;
+    font-weight: normal;
+}
+
+/* Contact/Auteur - Titre 1 */
+main > h1 {
+    text-align: center;
+    font-size: 3rem;
+    font-weight: normal;
+    margin: 60px 20px 60px;
+}
+
+/* Contact/Auteur - Titre 2 */
+main h2 {
+    text-align: center;
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin: 20px auto 30px;
+    max-width: 700px;
+    padding: 0px 20px;
+}
+
+/* PIED DE PAGE */
+footer {
+    background-color: var(--header-footer);
+    color: var(--menu-color);
+    padding: 25px 20px;
+    text-align: center;
+}
+
+/* Pied de page - Liste */
+footer nav ul {
+    list-style: none;
+    display: flex;
+    justify-content: space-around;
+    max-width: 800px;
+    margin: 0 auto 15px;
+}
+
+/* Pied de page - Couleur liste */
+footer nav a {
+    color: var(--menu-color);
+    text-decoration: none;
+}
+
+/* Pied de page - Survol */
+footer nav a:hover {
+    text-decoration: underline;
+}
+
+/* Pied de page - Ligne */
+footer hr {
+    border: none;
+    border-top: 1px solid var(--menu-color);
+    max-width: auto;
+    margin: 0 auto 15px;
+}
+
+/* PAGE D'ACCUEIL */
+
+/* Accueil - Description */
+.description {
+    max-width: 1000px;
+    margin: 0 auto 40px;
+    padding: 0 20px;
+    text-align: center;
+    text-align: justify;
+}
+
+/* Exemples - Général */
+.exemples-travail {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+/* Exemples - Légendes */
+.exemples-travail div {
+    flex: 1;
+    text-align: center;
+}
+
+/* Exemples - Images */
+.exemples-travail img {
+    width: 100%;
+    height: 320px;
+    object-fit: cover;
+    border-radius: 25px;
+    margin-bottom: 10px;
+}
+
+/* PAGE MES PRESTATIONS */
+
+/* Prestations - Blocs */
+article {
+    background-color: #fccfe8d2;
+    border-radius: 30px;
+    padding: 30px 40px;
+    margin: 0 auto 25px;
+    max-width: 850px;
+    width: 90%;
+    display: flex;
+    flex-direction: row;
+    align-items: center;
+    text-align: justify;
+    gap: 35px;
+}
+
+/* Prestations - Images */
+article img {
+    width: 180px;
+    border-radius: 20px;
+}
+
+/* Prestations - Titres */
+article h3 {
+    font-size: 1.5rem;
+    font-weight: normal;
+    margin-bottom: 8px;
+    text-align: left;
+}
+
+/* Prestations - Séparateurs */
+article hr {
+    border: none;
+    border-top: 1px solid var(--font-color);
+    margin-bottom: 12px;
+}
+
+/* PAGE DE CONTACT */
+form {
+    max-width: 600px;
+    width: 90%;
+    margin: 0 auto;
+    display: flex;
+    flex-direction: column;
+    gap: 18px;
+}
+
+form div {
+    display: flex;
+    flex-direction: column;
+    gap: 6px;
+}
+
+input,
+textarea {
+    width: 100%;
+    background-color: var(--form-color);
+    border: none;
+    padding: 12px;
+    font-family: inherit;
+    font-size: 1rem;
+}
+
+form button[type="submit"] {
+    background-color: var(--send-form-color);
+    color: var(--font-color);
+    border: none;
+    padding: 12px 35px;
+    font-family: inherit;
+    font-size: 1rem;
+    cursor: pointer;
+    align-self: flex-end;
+    margin-top: 10px;
+}
+
+form button[type="submit"]:hover {
+    background-color: var(--form-color);
+}
+
+/* PAGE AUTEUR */
+.auteur {
+    background-color: #310b1ae7;
+    color: rgb(255, 197, 207);
+    border-radius: 30px;
+    padding: 35px 45px;
+    margin: 0 auto 30px;
+    max-width: 850px;
+    width: 90%;
+}
+
+.auteur h2{
+    font-size: 2rem;
+    margin-bottom: 3rem;
+}
+.auteur img {
+    width: 220px;
+    border-radius: 20px;
+}
+
+.biographie, 
+.certificat {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+    margin-bottom: 30px;
+    text-align: justify;
+}
+
+
