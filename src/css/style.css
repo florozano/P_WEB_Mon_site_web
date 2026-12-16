@@ -159,7 +159,7 @@ footer nav a:hover {
 footer hr {
     border: none;
     border-top: 1px solid var(--menu-color);
-    max-width: auto;
+    max-width: 100%;
     margin: 0 auto 15px;
 }
 
@@ -239,6 +239,8 @@ article hr {
 }
 
 /* PAGE DE CONTACT */
+
+/* Formulaire - Cadre*/
 form {
     max-width: 600px;
     width: 90%;
@@ -248,12 +250,14 @@ form {
     gap: 18px;
 }
 
+/* Formulaire - Général*/
 form div {
     display: flex;
     flex-direction: column;
     gap: 6px;
 }
 
+/* Formulaire - Cases*/
 input,
 textarea {
     width: 100%;
@@ -264,6 +268,7 @@ textarea {
     font-size: 1rem;
 }
 
+/* Formulaire - Bouton d'envoi*/
 form button[type="submit"] {
     background-color: var(--send-form-color);
     color: var(--font-color);
@@ -276,11 +281,14 @@ form button[type="submit"] {
     margin-top: 10px;
 }
 
+/* Formulaire - Bouton d'envoi - Survol*/
 form button[type="submit"]:hover {
     background-color: var(--form-color);
 }
 
 /* PAGE AUTEUR */
+
+/* Auteur - Cadre*/
 .auteur {
     background-color: #310b1ae7;
     color: rgb(255, 197, 207);
@@ -291,15 +299,19 @@ form button[type="submit"]:hover {
     width: 90%;
 }
 
+/* Auteur - Titre 2*/
 .auteur h2{
     font-size: 2rem;
     margin-bottom: 3rem;
 }
+
+/* Auteur - Images*/
 .auteur img {
     width: 220px;
     border-radius: 20px;
 }
 
+/* Auteur - Sections paragraphes*/
 .biographie, 
 .certificat {
     display: flex;
@@ -310,5 +322,9 @@ form button[type="submit"]:hover {
     margin-bottom: 30px;
     text-align: justify;
 }
+
+/*Version Smartphone*/
+
+
 
 
