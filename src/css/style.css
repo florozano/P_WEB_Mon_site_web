@@ -176,23 +176,27 @@ footer hr {
 
 /* Exemples - Général */
 .exemples-travail {
-    display: flex;
-    flex-direction: row;
-    justify-content: space-between;
-    gap: 40px;
     max-width: 1000px;
     margin: 0 auto;
     padding: 0 20px;
 }
 
+/* Exemples - Les 3 images côte à côte */
+.liste-exemples {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    gap: 40px;
+}
+
 /* Exemples - Légendes */
-.exemples-travail div {
+.liste-exemples div {
     flex: 1;
     text-align: center;
 }
 
 /* Exemples - Images */
-.exemples-travail img {
+.liste-exemples img {
     width: 100%;
     height: 320px;
     object-fit: cover;
@@ -324,7 +328,81 @@ form button[type="submit"]:hover {
 }
 
 /*Version Smartphone*/
+@media screen and (max-width: 767px) {
+    /* En-tête : logo plus petit et espace réduit */
+    header {
+        padding: 10px 12px;
+    }
 
+    header img {
+        width: 45px;
+    }
 
+    /* On cache le bouton Menu */
+    header nav button {
+        display: none;
+    }
 
+    /* On laisse les 3 liens visibles sur la même ligne */
+    header nav ul {
+        display: flex;
+        gap: 6px;
+    }
 
+    /* Boutons plus compacts pour que tout rentre */
+    header nav a {
+        padding: 6px 10px;
+        font-size: 0.78rem;
+        white-space: nowrap;
+    }
+
+    /* --- Garde bien le reste de ta media query en dessous --- */
+    .couverture img {
+        height: 280px;
+    }
+
+    .couverture h1 {
+        font-size: 2.2rem;
+        padding: 0 15px;
+    }
+
+    main > h1 {
+        font-size: 2rem;
+        margin: 35px 15px 25px;
+    }
+
+    main h2 {
+        font-size: 1.2rem;
+    }
+
+    .liste-exemples {
+        flex-direction: column;
+        gap: 25px;
+    }
+
+    article {
+        flex-direction: column;
+        text-align: center;
+        padding: 25px 20px;
+        gap: 20px;
+    }
+
+    article h3 {
+        text-align: center;
+    }
+
+    .auteur {
+        padding: 25px 20px;
+    }
+
+    .biographie,
+    .certificat {
+        flex-direction: column-reverse;
+        gap: 20px;
+    }
+
+    footer nav ul {
+        flex-direction: column;
+        gap: 10px;
+    }
+}
